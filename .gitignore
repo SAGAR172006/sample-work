@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local persistence & caches
+*.db
+*.sqlite
+*.sqlite3
+outputs/
+rag_index/
+.faiss_cache/
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
